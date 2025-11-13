@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="home">
+            <h3>HOME</h3>
+            <div class="score-1"><h2 id="home-score">0</h2></div>
+            <div class="first-grid">
+                <button id="plus-one-home" onclick="addOneHome()">+1</button>
+                <button id="plus-two-home" onclick="addTwoHome()">+2</button>
+                <button id="plus-three-home" onclick="addThreeHome()">+3</button>
+            </div>
+        </div>
+        <div class="away">
+            <h3>AWAY</h3>
+            <div class="score-2"><h2 id="away-score">0</h2></div>
+                <div class="second-grid">
+                    <button id="plus-one-away" onclick="addOneAway()">+1</button>
+                    <button id="plus-two-away" onclick="addTwoAway()">+2</button>
+                    <button id="plus-three-away" onclick="addThreeAway()">+3</button>
+                </div> 
+        </div>
+    <button id="reset" onclick="reset()">reset</button>
+    </div> 
+    <script src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+html, body{
+    margin: 0;
+    height: 100%;
+    background-color:#1B244A ;
+    font-family: "Orbitron", sans-serif;
+    color: white;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 385px;
+    width: 575px;
+
+   
+
+}
+.home{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    
+}
+.away{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    
+}
+.score-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 122px;
+    width: 155px;
+    background-color: black;
+    color: #F94F6D;
+    font-size: 30px;
+    font-weight: 400;
+    border-radius: 8px;
+    
+}
+.score-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 122px;
+    width: 155px;
+    background-color: black;
+    color: #F94F6D;
+    font-size: 30px;
+    font-weight: 400;
+    border-radius: 8px;
+}
+.first-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 45px);
+    grid-template-rows: 45px;
+    width: 100%;
+    gap: 1rem;
+    justify-content: center;
+}
+.second-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 45px);
+    grid-template-rows: 45px;
+    width: 100%;
+    gap: 1rem;
+    justify-content: center;
+}
+button{
+    font-family: "Orbitron", sans-serif;
+    border: 1px solid #9AABD8;
+    border-radius: 8px;
+    color: white;
+    background-color: #1B244A;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover{
+    background-color: blak;
+}
+button:active{
+    background-color:#F94F6D ;
+}
+h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    margin-bottom: 0;
+
+}
+#reset {
+    height: 50px;
+    width: 60px;
+}

@@ -1,0 +1,1 @@
+a simple score board using JavaScript
